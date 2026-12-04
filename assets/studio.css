@@ -46,16 +46,30 @@ body[data-studio-page] iframe{max-width:100%;border:1px solid var(--studio-line)
 body[data-studio-page] .wp-block-button__link{border:1px solid var(--studio-line);background:transparent;color:var(--studio-text)!important;border-radius:0;padding:15px 25px;font-size:14px}
 body[data-studio-page] .wp-block-button__link:hover{background:var(--studio-accent);color:var(--studio-bg)!important}
 body[data-studio-page] .studio-footer{padding:42px 5vw;display:flex;align-items:center;justify-content:flex-end;gap:30px;border-top:1px solid var(--studio-line);background:var(--studio-bg);text-align:left}
-.footer-meta{display:flex;align-items:center;gap:24px;color:var(--studio-muted);font-size:12px}
+.footer-meta{display:flex;align-items:center;flex-wrap:wrap;gap:24px;color:var(--studio-muted);font-size:12px}
 body[data-studio-page=home] #content>.ast-container{max-width:none;padding:0}
 body[data-studio-page=home] .ast-article-single{padding:0}
 body[data-studio-page=home] .entry-header{display:none}
 body[data-studio-page=home] .site-content,body[data-studio-page=home] #content,body[data-studio-page=home] #content>.ast-container,body[data-studio-page=home] .site-main,body[data-studio-page=home] .entry-content{background:var(--studio-bg)!important}
 body[data-studio-page=home] .wp-block-video{margin:0!important;width:100%;background:#000;line-height:0}
-body[data-studio-page=home] .studio-home-trailer{display:block;width:100%;height:auto;aspect-ratio:16/9;max-width:none;border:0;background:#000}
+body[data-studio-page=home] .studio-home-trailer{position:relative;display:grid;place-items:end center;width:100%;aspect-ratio:16/9;background:#000}
+.studio-home-trailer .studio-youtube-fallback{position:absolute;inset:0;display:grid;place-items:end center}
+.studio-home-trailer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.studio-home-trailer span{position:relative;margin:0 12px clamp(16px,4vw,48px);padding:14px 20px;background:#151515;color:#fff;line-height:1.4;border:1px solid var(--studio-line);border-radius:6px}
+body[data-studio-page] .studio-youtube iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0}
+body[data-studio-page] .studio-home-trailer iframe{position:absolute;inset:0;height:100%}
+body[data-studio-page] [data-embed-fallback][hidden],#external-content-consent[hidden],.studio-cookie-settings[hidden]{display:none}
+.studio-cookie-settings{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;text-decoration:underline}
+.studio-cookie-settings:focus-visible{outline:2px solid var(--studio-accent);outline-offset:3px}
+body[data-studio-page] .studio-media-link{display:flex;flex-direction:column;gap:6px;padding:20px;margin-block:12px;width:100%;box-sizing:border-box;border:1px solid var(--studio-line);border-radius:6px;background:#ffffff06;color:var(--studio-text);text-align:left;text-decoration:none}
+.studio-media-link span{color:var(--studio-accent)}
+body[data-studio-page] .steam-store-card{width:100%;max-width:646px;margin:12px auto}
+body[data-studio-page] .steam-store-card .studio-media-link{border-top:3px solid #66a5d9}
+body[data-studio-page] .steam-store-card iframe{display:block;width:100%;height:190px;border:0}
+.studio-media-link:hover,.studio-home-trailer:hover span{text-decoration:underline}
+.studio-media-link:focus-visible,.studio-home-trailer a:focus-visible{outline:2px solid var(--studio-accent);outline-offset:-3px}
 body[data-studio-page=home] .entry-content>p:empty{display:none}
 body[data-studio-page=home] .entry-content>center{padding:45px 5vw;background:var(--studio-bg)!important;border-top:1px solid var(--studio-line);border-bottom:1px solid var(--studio-line)}
-body[data-studio-page=home] .entry-content>center iframe{display:block;margin:0 auto}
 body[data-studio-page=games] .wp-block-media-text{grid-template-columns:55% auto!important;background:var(--studio-surface);border:1px solid var(--studio-line)}
 body[data-studio-page=games] .wp-block-media-text__media{height:100%;min-height:330px;overflow:hidden}
 body[data-studio-page=games] .wp-block-media-text__media img{width:100%;height:100%;object-fit:cover;transition:transform .6s}

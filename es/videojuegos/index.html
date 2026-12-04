@@ -150,7 +150,9 @@ a {
 .wp-container-core-columns-is-layout-7387b849{flex-wrap:nowrap;}
 /*# sourceURL=core-block-supports-inline-css */
 </style>
-<link rel="stylesheet" href="/assets/studio.css"></head>
+<link rel="stylesheet" href="/assets/studio.css"><style>.studio-legal[data-astro-cid-nthpoxjd]{width:min(90%,760px);color:var(--studio-text);margin:0 auto;padding:60px 0 90px}h1[data-astro-cid-nthpoxjd]{color:inherit;margin:0 0 30px;font-family:Georgia,serif;font-size:clamp(38px,5vw,64px)}h2[data-astro-cid-nthpoxjd]{color:inherit;margin:28px 0 10px;font-size:1.35rem}a[data-astro-cid-nthpoxjd]{color:var(--studio-accent);text-decoration:underline}
+aside[data-astro-cid-upm6y4nd]{z-index:1000;border:1px solid var(--studio-muted);background:var(--studio-surface);width:min(100% - 2rem,32rem);max-height:calc(100dvh - 2rem);color:var(--studio-text);padding:1.15rem;position:fixed;inset:auto 1rem 1rem;overflow:auto;box-shadow:0 6px 26px #0008}h2[data-astro-cid-upm6y4nd]{color:inherit;margin:0 0 .4rem;font-size:1.2rem}p[data-astro-cid-upm6y4nd]{margin:0 0 .7rem;font-size:.94rem;line-height:1.45}a[data-astro-cid-upm6y4nd]{color:var(--studio-accent);text-decoration:underline}.consent-services[data-astro-cid-upm6y4nd],.consent-actions[data-astro-cid-upm6y4nd]{flex-wrap:wrap;gap:.5rem;display:flex}.consent-services[data-astro-cid-upm6y4nd]{gap:.5rem 1.3rem;margin-bottom:.8rem}.consent-services[data-astro-cid-upm6y4nd] input[data-astro-cid-upm6y4nd]{accent-color:var(--studio-accent)}button[data-astro-cid-upm6y4nd]{border:1px solid var(--studio-muted);background:var(--studio-bg);color:var(--studio-text);font:inherit;cursor:pointer;flex:8rem;padding:.58rem}button[data-astro-cid-upm6y4nd]:focus-visible,a[data-astro-cid-upm6y4nd]:focus-visible,input[data-astro-cid-upm6y4nd]:focus-visible{outline:2px solid var(--studio-accent);outline-offset:2px}
+</style></head>
   <body class="wp-singular page-template-default page page-id-77 wp-custom-logo wp-embed-responsive wp-theme-astra noptin ast-desktop ast-plain-container ast-no-sidebar astra-4.13.11 ast-single-post ast-inherit-site-logo-transparent ast-hfb-header ast-full-width-primary-header ast-normal-title-enabled" itemscope itemtype="https://schema.org/WebPage" data-studio-page="games">
     
 <script data-cfasync="false">
@@ -175,7 +177,7 @@ a {
   </nav>
 </header>
       
-  <div class="site-content" id="content">
+    <div class="site-content" id="content">
 <div class="ast-container">
 <div class="content-area primary" id="primary">
 <main class="site-main" id="main">
@@ -197,11 +199,33 @@ a {
 </div><!-- #primary -->
 </div> <!-- ast-container -->
 </div>
-
+  
       <footer id="colophon" class="studio-footer">
-  <div class="footer-meta"><a href="/es/contacto/">Contacto</a><a href="https://linktr.ee/kuraishisama" target="_blank" rel="noopener noreferrer">Linktree ↗</a><a href="/">English</a><span>Copyright © 2026</span></div>
+  <div class="footer-meta">
+    <a href="/es/contacto/">Contacto</a>
+    <a href="/es/aviso-legal/">Aviso legal</a><a href="/es/privacidad/">Política de privacidad</a><a href="/es/cookies/">Política de cookies</a>
+    <button class="studio-cookie-settings" type="button" data-consent-settings aria-controls="external-content-consent" aria-expanded="false" hidden>Preferencias de cookies</button>
+    <a href="https://linktr.ee/kuraishisama" target="_blank" rel="noopener noreferrer">Linktree ↗</a>
+    <a href="/games/" lang="en">English</a>
+    <span>Copyright © 2026</span>
+  </div>
 </footer>
     </div>
+    <aside id="external-content-consent" aria-labelledby="external-content-consent-title" hidden data-astro-cid-upm6y4nd>
+  <h2 id="external-content-consent-title" tabindex="-1" data-astro-cid-upm6y4nd>Preferencias de cookies</h2>
+  <p data-astro-cid-upm6y4nd>Puedes activar los vídeos de YouTube (Google) y la ficha de Steam (Valve) por separado. Los servicios que actives recibirán datos como tu IP y podrán usar cookies o almacenamiento del navegador. Guardamos tus preferencias durante 180 días.</p>
+  <p data-astro-cid-upm6y4nd><a href="/es/cookies/" data-astro-cid-upm6y4nd>Política de cookies</a></p>
+  <div class="consent-services" data-astro-cid-upm6y4nd>
+    <label data-astro-cid-upm6y4nd><input type="checkbox" data-consent-service="youtube" data-astro-cid-upm6y4nd> Vídeos de YouTube</label>
+    <label data-astro-cid-upm6y4nd><input type="checkbox" data-consent-service="steam" data-astro-cid-upm6y4nd> Ficha de Steam</label>
+  </div>
+  <div class="consent-actions" data-astro-cid-upm6y4nd>
+    <button type="button" data-consent-action="reject" data-astro-cid-upm6y4nd>Rechazar todo</button>
+    <button type="button" data-consent-action="save" data-astro-cid-upm6y4nd>Guardar selección</button>
+    <button type="button" data-consent-action="accept" data-astro-cid-upm6y4nd>Aceptar todo</button>
+  </div>
+</aside>
+<script type="module">var e={youtube:`youtube-consent-v1`,steam:`steam-consent-v1`},t=15552e6,n=document.querySelector(`#external-content-consent`),r=document.querySelector(`[data-consent-settings]`),i=[...document.querySelectorAll(`[data-external-service]`)];function a(t){let n=e[t];try{let e=JSON.parse(localStorage.getItem(n)||`null`);if(e&&e.expires>Date.now()&&[`accepted`,`rejected`].includes(e.choice))return e.choice;e&&localStorage.removeItem(n)}catch{}}if(n&&r){let o=n.querySelector(`[data-consent-service="youtube"]`),s=n.querySelector(`[data-consent-service="steam"]`),c=!1,l=e=>{n.hidden=!e,r.setAttribute(`aria-expanded`,String(e))},u=e=>{o.checked=e.youtube===`accepted`,s.checked=e.steam===`accepted`;for(let t of i){let n=t.dataset.externalService,r=t.querySelector(`iframe`),i=t.querySelector(`[data-embed-fallback]`);if(e[n]!==`accepted`){r?.remove(),i&&(i.hidden=!1);continue}if(r)continue;let a=document.createElement(`iframe`);a.title=t.dataset.embedTitle,a.loading=n===`steam`||t.hasAttribute(`data-youtube-autoplay`)?`eager`:`lazy`,n===`youtube`&&(a.allow=`autoplay; encrypted-media; picture-in-picture; fullscreen`,a.allowFullscreen=!0),a.referrerPolicy=`strict-origin-when-cross-origin`,a.src=t.dataset.embedSrc,t.append(a),i&&(i.hidden=!0)}l(i.some(t=>!e[t.dataset.externalService]))},d=()=>u({youtube:a(`youtube`),steam:a(`steam`)});r.hidden=!1,r.addEventListener(`click`,()=>{c=!0,l(!0),n.querySelector(`h2`)?.focus()});for(let a of n.querySelectorAll(`[data-consent-action]`))a.addEventListener(`click`,()=>{let n=a.dataset.consentAction,l=e=>n===`accept`||n===`save`&&e.checked?`accepted`:`rejected`,d={youtube:l(o),steam:l(s)},f=Date.now()+t;try{localStorage.setItem(e.youtube,JSON.stringify({choice:d.youtube,expires:f})),localStorage.setItem(e.steam,JSON.stringify({choice:d.steam,expires:f}))}catch{}u(d);let p=i[0]?.querySelector(`iframe, [data-embed-fallback]:not([hidden])`);(c?r:p||r).focus({preventScroll:!0}),c=!1});window.addEventListener(`storage`,t=>{(t.key===null||Object.values(e).some(e=>e===t.key))&&d()}),d()}</script>
     
 <div class="ast-scroll-top-icon ast-scroll-to-top-right" data-on-devices="both" id="ast-scroll-top" tabindex="0">
 <span class="ast-icon icon-arrow"><svg class="ast-arrow-svg" enable-background="new 57 35.171 26 16.043" height="16.043px" version="1.1" viewbox="57 35.171 26 16.043" width="26px" x="0px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" y="0px">
